@@ -1,0 +1,69 @@
+.violino-home {
+  padding: 64px 0 120px 0;
+}
+
+.violino-home h2 {
+  margin-bottom: 32px;
+}
+
+.violino-home ul {
+  display: flex;
+  gap: 20px;
+  max-width: 1440px;
+  padding: 0 20px 12px 20px;
+  margin: auto;
+  overflow-x: auto;
+}
+
+#violinos .violino-home ul {
+  padding: none;
+}
+
+#violinos .violino-home h2 {
+  padding: 0 20px;
+}
+
+.violino-home-lista a {
+  display: block;
+}
+
+.violino-home-lista li {
+  display: grid;
+  min-width: 240px;  
+}
+
+.violino-home-lista img {
+  margin-bottom: 8px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.violino-home-lista h3 {
+  margin-bottom: 0px;
+  display: flex;
+  align-items: center;
+}
+
+.violino-home-lista h3::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 8px;
+  background-image: var(--gradient);
+  margin-right: 8px;
+  transition: .3s;
+}
+
+.violino-home-lista li span {
+  margin-left: 20px;
+}
+
+.violino-home-lista a:hover h3::before {
+  width: 24px;
+}
+
+@media (max-width: 800px) {
+  .violino-home {
+    padding-bottom: 60px;
+  }
+}
